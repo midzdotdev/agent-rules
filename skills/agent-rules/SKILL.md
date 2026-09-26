@@ -30,6 +30,7 @@ Not yet promoted to rules — apply when the topic matches.
 - [Always ship light + dark HTML artifacts, match system theme by default](learnings/2026-06-23-html-themes-match-system.md) — *html*
 - [Clean up after yourself](learnings/2026-06-25-cleanup-artifacts.md) — *workflow*
 - [Prove the subject exists before asserting on it](learnings/2026-07-27-assertions-that-cannot-fail.md) — *testing*
+- [Configure the client's retries; don't write your own](learnings/2026-09-26-client-retry-config.md) — *error-handling*
 
 ## See also
 
