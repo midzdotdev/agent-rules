@@ -31,6 +31,7 @@ Not yet promoted to rules — apply when the topic matches.
 - [Clean up after yourself](learnings/2026-06-25-cleanup-artifacts.md) — *workflow*
 - [Prove the subject exists before asserting on it](learnings/2026-07-27-assertions-that-cannot-fail.md) — *testing*
 - [Configure the client's retries; don't write your own](learnings/2026-09-26-client-retry-config.md) — *error-handling*
+- [Make every reference openable and self-explaining](learnings/2026-12-16-reference-ids-for-the-reader.md) — *communication*
 
 ## See also
 
